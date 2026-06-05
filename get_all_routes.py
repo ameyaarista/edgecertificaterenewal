@@ -21,7 +21,7 @@ UNDERLINE = "\033[4m"
 token = "Token XXYY"
 vco_url = "https://vco301-syd1.velocloud.net/portal/"
 
-ENTERPRISE_ID = 539
+ENTERPRISE_ID = NNN #<- Change this
 
 def api_call(method, params):
     headers = CaseInsensitiveDict()
